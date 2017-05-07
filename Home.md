@@ -23,3 +23,9 @@
 
 
 ![run cod](http://i64.tinypic.com/jfi0zo.png)
+
+
+<h4> Ringraziamenti </h4>
+<p>Ringrazio Amhed Khattab che ha commentato, sulla pull request creata dal professore, scrivendo in che modo si 
+genera il tempo random stabilito un range. Gianmarco Rampulla per aver anche lui commentato scrivendo come
+si inseriscono le immagini sulla wiki e aver spiegato a cosa serve il metodo join. </p> 
