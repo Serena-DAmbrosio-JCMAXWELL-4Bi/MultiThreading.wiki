@@ -23,7 +23,7 @@
 
 
 ![run cod](http://i64.tinypic.com/jfi0zo.png)
-
+<p> In questo esercizio è sorto un problema, cioè che i Threads entrano in conflitto quando accedono alla stessa variabile, per ovviare a questo problema bisogna usare i MONITOR.</p>
 
 <h4> Ringraziamenti </h4>
 <p>Ringrazio Amhed Khattab che ha commentato, sulla pull request creata dal professore, scrivendo in che modo si 
