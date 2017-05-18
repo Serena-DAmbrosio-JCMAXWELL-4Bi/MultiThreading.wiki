@@ -10,6 +10,7 @@
  <i>il quale permette di aspettare che un thread finisca per continuare con l'elaborazione</i>
 <li> TimeUnit.MILLISECONDS.sleep().</li>
  <i>il quale permette di far fermare un thread momentaneamente.</i>
+<li>L'utilizzo dei <b>monitor</b>. </li>
 </ul>
 
 <br>
