@@ -16,7 +16,7 @@
 <br>
 <p>ESEMPIO DI CODICE ESEGUITO
 
--![run cod](http://i64.tinypic.com/jfi0zo.png)
+![run cod](http://i64.tinypic.com/jfi0zo.png)
 
 </p>
 
