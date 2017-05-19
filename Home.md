@@ -22,6 +22,6 @@
 
 
 <h4> Ringraziamenti </h4>
-<p>-<p>Ringrazio Amhed Khattab che ha commentato, sulla pull request creata dal professore, scrivendo in che modo si 
+<p>Ringrazio Amhed Khattab che ha commentato, sulla pull request creata dal professore, scrivendo in che modo si 
 -genera il tempo random stabilito un range. Gianmarco Rampulla per aver anche lui commentato scrivendo come
--si inseriscono le immagini sulla wiki e aver spiegato a cosa serve il metodo join, Stefano Cilenti il quale mi ha dato una mano per fare la condizione da verificare quando toe capiti dopo tac. </p>  </p> 
+-si inseriscono le immagini sulla wiki e aver spiegato a cosa serve il metodo join, Stefano Cilenti il quale mi ha dato una mano per fare la condizione da verificare quando toe capiti dopo tac. </p>
