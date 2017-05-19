@@ -26,4 +26,4 @@
 
 
 <h4> Ringraziamenti </h4>
-<p>. </p> 
+<p>Ringrazio Teodora Chirila e Gianmarco Rampulla per avermi aiutato con gli errori che mi sono usciti nel codice, che seppur banali non sono riuscita a capire da sola. </p> 
