@@ -1,0 +1,71 @@
+<p>ESEMPIO DI CODICE ESEGUITO
+run:
+<br>
+Main Thread iniziata...
+<br>
+<TIC> TIC: 10
+<br>
+<TOE> TOE: 10
+<br>
+<TAC> TAC: 10
+<br>
+<TOE> TOE: 9 <--------
+<br>
+<TIC> TIC: 9
+<br>
+<TOE> TOE: 8
+<br>
+<TAC> TAC: 9
+<br>
+<TOE> TOE: 7 <--------
+<br>
+<TIC> TIC: 8
+<br>
+<TOE> TOE: 6
+<br>
+<TAC> TAC: 8
+<br>
+<TOE> TOE: 5 <--------
+<br>
+<TOE> TOE: 4
+<br>
+<TIC> TIC: 7
+<br>
+<TOE> TOE: 3
+<br>
+<TOE> TOE: 2
+<br>
+<TAC> TAC: 7
+<br>
+<TOE> TOE: 1 <--------
+<br>
+<TIC> TIC: 6
+<br>
+<TAC> TAC: 6
+<br>
+<TIC> TIC: 5
+<br>
+<TAC> TAC: 5
+<br>
+<TIC> TIC: 4
+<br>
+<TAC> TAC: 4
+<br>
+<TIC> TIC: 3
+<br>
+<TAC> TAC: 3
+<br>
+<TIC> TIC: 2
+<br>
+<TAC> TAC: 2
+<br>
+<TIC> TIC: 1
+<br>
+<TAC> TAC: 1
+<br>
+Main Thread completata! tempo di esecuzione: 7460ms
+<br>
+Toe è capitato dopo di Tac: 4 volte;
+<br>
+BUILD SUCCESSFUL (total time: 7 seconds)
+</p>
