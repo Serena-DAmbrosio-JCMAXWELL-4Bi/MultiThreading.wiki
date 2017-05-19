@@ -1,3 +1,13 @@
+<h1>TicTacToe ESERCIZIO 2</h1>
+<p> In quest'esercizio si è appreso: 
+<ul>
+<li> I monitor. </li>
+
+</ul>
+
+<br>
+
+
 <p>ESEMPIO DI CODICE ESEGUITO
 run:
 <br>
@@ -69,3 +79,6 @@ Toe è capitato dopo di Tac: 4 volte;
 <br>
 BUILD SUCCESSFUL (total time: 7 seconds)
 </p>
+
+
+<p>Ringrazio Teodora Chirila e Gianmarco Rampulla per avermi aiutato con gli errori che mi sono usciti nel codice, che seppur banali non sono riuscita a capire da sola. Luca Ronca per la gestione della wiki. </p> 
