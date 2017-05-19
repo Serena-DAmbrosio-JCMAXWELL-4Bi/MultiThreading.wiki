@@ -9,7 +9,7 @@ Main Thread iniziata...
 <br>
 <TAC> TAC: 10
 <br>
-<TOE> TOE: 9 <--------
+<TOE> TOE: 9 --------
 <br>
 <TIC> TIC: 9
 <br>
@@ -17,7 +17,7 @@ Main Thread iniziata...
 <br>
 <TAC> TAC: 9
 <br>
-<TOE> TOE: 7 <--------
+<TOE> TOE: 7 --------
 <br>
 <TIC> TIC: 8
 <br>
@@ -25,7 +25,7 @@ Main Thread iniziata...
 <br>
 <TAC> TAC: 8
 <br>
-<TOE> TOE: 5 <--------
+<TOE> TOE: 5 --------
 <br>
 <TOE> TOE: 4
 <br>
@@ -37,7 +37,7 @@ Main Thread iniziata...
 <br>
 <TAC> TAC: 7
 <br>
-<TOE> TOE: 1 <--------
+<TOE> TOE: 1 --------
 <br>
 <TIC> TIC: 6
 <br>
