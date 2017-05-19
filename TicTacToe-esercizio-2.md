@@ -1,8 +1,9 @@
 <h1>TicTacToe ESERCIZIO 2</h1>
 <p> In quest'esercizio si è appreso: 
 <ul>
-<li> I monitor. </li>
-
+<li> L'utilizzo dei monitor. </li>
+<i> cosa sono i monitor </i>
+<p> I MONITORs sono degli oggetti che controllano come interagiscono tra di loro i Threads, inoltre mette a disposizione delle variabili ad altri oggetti che sono all'interno dei Threads. </p>
 </ul>
 
 <br>
