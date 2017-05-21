@@ -3,7 +3,7 @@
 <ul>
 <li> L'utilizzo dei monitor. </li>
 <i> cosa sono i monitor </i>
-<p> I MONITORs sono degli oggetti che controllano come interagiscono tra di loro i Threads, inoltre mette a disposizione delle variabili ad altri oggetti che sono all'interno dei Threads. </p>
+<p> I MONITORs sono degli oggetti che controllano come interagiscono tra di loro i Threads, inoltre mette a disposizione delle variabili ad altri oggetti che sono all'interno dei Threads. Di conseguenza i threads non entrano in conflitto. A livello informatico per utilizzare i monitor vi è la necessità di creare una classe monitor "Monitor" che contiene una variabile che salva l'ultimo thread. Per l'accesso alle variabili condivise dal Monitor si deve solo usare i metodi messi a disposizione dal Monitor. I metodi del Monitor hanno una parola-chiave : Synchronized. Questa parola permette di far usare lr variabili a un thread per volta.</p>
 </ul>
 
 <br>
