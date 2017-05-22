@@ -81,5 +81,6 @@ Toe è capitato dopo di Tac: 4 volte;
 BUILD SUCCESSFUL (total time: 7 seconds)
 </p>
 
+<h4> ESPERIMENTO : Cosa succede se si toglie il synchronized? </h4>
 
 <p>Ringrazio Teodora Chirila e Gianmarco Rampulla per avermi aiutato con gli errori che mi sono usciti nel codice, che seppur banali non sono riuscita a capire da sola. Luca Ronca per la gestione della wiki. </p> 
