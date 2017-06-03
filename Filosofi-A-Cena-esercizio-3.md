@@ -1,4 +1,32 @@
-<h3> I filosofi a cena </h3>
+<h1> I filosofi a cena </h1>
 <p> <i> I filosofi a cena </i> è un esercizio molto conosciuto nell'ambito informatico, questo compito illustra il <b> problema della concorrenza</b> e <b>sincronizzazione dei processi.</b> Il problema è: ci sono 5 filosofi attorno a un tavolo e per mangiare hanno bisogno di 2 forchette, in questo tavolo ci sono 5 forchette quindi ogni filosofo ha la forchetta sia a destra sia a sinistra. La questione è di sincronizzare i filosofi ,che in questo caso sono "thread", in modo tale da non entrare in conflitto con le forchette e fare in modo che quando uno mangia quello al suo fianco aspetta e pensa. </p> <br>
 <a href='https://postimg.org/image/lu8hfwmxn/' target='_blank'><img src='https://s9.postimg.org/56gzdes67/IC338850.png' border='0' alt='IC338850'/><br /><a target='_blank' href='https://postimage.io/index.php?lang=italian'></a><br />
-<p>Lo scopo di quest esercizio è di capire attraverso questo codice <a href="https://github.com/Prof-Matteo-Palitto-JCMaxwell/MultiThreading/blob/master/FilosofiACena.java">"filosofi a cena" </a>
+<p>Lo scopo di quest esercizio è di capire attraverso questo codice <a href="https://github.com/Prof-Matteo-Palitto-JCMaxwell/MultiThreading/blob/master/FilosofiACena.java">"filosofi a cena" </a> i concetti dei seguenti metodi:<br>
+<ul>
+<li> <b>Wait()</b>; </li>
+<li> <b>Notify()</b>; </li>
+<li> <b>NotifyAll()</b>; </li>
+</ul>
+e il concetto di <b>Enum</b>, che non è un metodo ma una variabile.
+</p>
+<h3> ENUM () </h3>
+<p> Partiamo col spiegare l'unica variabile. Enum significa enumerator e viene usato per dichiarare un'enumerazione. E' pensato per poter assumere solo un determinato set di valori scelti ovviamente dallo sviluppatore. <br>
+Analizziamo il nostro codice:
+<hr>
+   public enum Azione {
+<br>
+<dir>PENSA(0),  
+<br>
+vuolePRENDEREforchette(1),  
+<br>
+ASPETTAforchette (2), 
+<br>
+MANGIA (3), 
+<br>
+seNEandatoVIA (4);
+<br>
+}
+</dir>
+<hr>
+Come possiamo notare enum in questo caso può assumere 5 valori, che sono: PENSA(0), vuolePRENDEREforchette(1), ASPETTAforchette(2), MANGIA(3), seNEandatoVIA(4). Perchè è molto utile enum? Perchè durante la compilazione del codice avviene un controllo sulla validità degli input, se invece usassimo le stringhe non verrebe segnalato nessun errore ma il codice non funziona. Quindi nei casi in cui nei programmi ci sono delle variabili costanti è bene usare Enum invece che string onde evitare errori di sintassi che si provocherebbero usando string. Questo è uno dei motivi per cui conviene usare enum. </p>
+<h3> WAIT () </h3>
