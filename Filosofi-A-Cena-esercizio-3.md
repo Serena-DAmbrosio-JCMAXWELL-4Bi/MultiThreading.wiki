@@ -56,7 +56,7 @@ Esempio del codice:
 <br>forchetta[Destra] = true; 
 <br>notifyAll();
 <br>}
-<br></dir>}
+<br></dir></dir>}
 <hr>
 In questo caso notifyAll() invia una notifica a tutti i threads che in attesa che un thread ha riposato le forhcette quindi sono di nuovo disponibili e si possono rimettere in coda per "competerle".
 <br><b> NOTA BENE </b>: in questi metodi vi è necessariamente l'ultilizzo di synchronized(che abbiamo visto nel TicTacToe Esercizio2).
