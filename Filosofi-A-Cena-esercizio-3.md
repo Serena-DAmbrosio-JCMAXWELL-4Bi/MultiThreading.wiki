@@ -30,3 +30,17 @@ seNEandatoVIA (4);
 <hr>
 Come possiamo notare enum in questo caso può assumere 5 valori, che sono: PENSA(0), vuolePRENDEREforchette(1), ASPETTAforchette(2), MANGIA(3), seNEandatoVIA(4). Perchè è molto utile enum? Perchè durante la compilazione del codice avviene un controllo sulla validità degli input, se invece usassimo le stringhe non verrebe segnalato nessun errore ma il codice non funziona. Quindi nei casi in cui nei programmi ci sono delle variabili costanti è bene usare Enum invece che string onde evitare errori di sintassi che si provocherebbero usando string. Questo è uno dei motivi per cui conviene usare enum. </p>
 <h3> WAIT () </h3>
+Passiamo ora a spiegare il concetto del metodo Wait(). Questo metodo lo troviamo in questo pezzo di codice: <br>
+<hr>
+public synchronized void aspettaFORCHETTE() {
+<br>
+<dir>try {
+<dir>wait(); 
+<br>} catch (InterruptedException ex) {
+<br>Logger.getLogger(Tavola.class.getName()).log(Level.SEVERE, null, ex);
+<br>}
+</dir>}
+</dir>
+<hr>
+Wait() si usa quando si vuol far uscire dal monitor, o meglio di far rilasciare il possesso di quel derminato metodo in cui è invocato wait(), un thread e dunque lo si mette in stato di attesa. Quindi il thread che accede al metodo aspettaFORCHETTE entra in stato di wait() fino a quando non ritornerà "in fila" attraverso notify() o notifyAll().
+<h3> NOTIFY() </h3>
