@@ -43,4 +43,20 @@ public synchronized void aspettaFORCHETTE() {
 </dir>
 <hr>
 Wait() si usa quando si vuol far uscire dal monitor, o meglio di far rilasciare il possesso di quel derminato metodo in cui è invocato wait(), un thread e dunque lo si mette in stato di attesa. Quindi il thread che accede al metodo aspettaFORCHETTE entra in stato di wait() fino a quando non ritornerà "in fila" attraverso notify() o notifyAll().
-<h3> NOTIFY() </h3>
+<h3> NOTIFY() e NOTIFYALL() </h3>
+Il metodo notify() serve per rimettere in fila il primo thread in stato di wait(). Mentre notifyall() fa la stessa cosa di notify() ma a differenza che rimette in coda tutti i threads per competere di nuovo per la risorsa richeista.
+Esempio del codice: 
+<hr>
+<dir>public synchronized void posaFORCHETTE (int Sinistra) {
+<br><dir>int Destra = Sinistra + 1;        
+<br>if (Destra == posti) {
+<br><dir>Destra = 0;
+<br></dir>}
+<br>forchetta[Sinistra] = true; 
+<br>forchetta[Destra] = true; 
+<br>notifyAll();
+<br>}
+<br></dir>}
+<hr>
+In questo caso notifyAll() invia una notifica a tutti i threads che in attesa che un thread ha riposato le forhcette quindi sono di nuovo disponibili e si possono rimettere in coda per "competerle".
+<b> NOTA BENE </b>: in questi metodi vi è necessariamente l'ultilizzo di synchronized(che abbiamo visto nel TicTacToe Esercizio2).
